@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  button {
+    cursor: pointer;
+  }
+}
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+:root {
+  --text: #1f1c22;
+
+  --sans: "DM Sans", system-ui, "Segoe UI", Roboto, sans-serif;
+
+  font-family: var(--sans);
+  font-size: 20px;
+  letter-spacing: -0.3px;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+}
